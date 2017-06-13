@@ -1,31 +1,36 @@
  
 Campaign
+========
  
 Prologue
+--------
  
-((Before the Anitos ruled over planet, it was completely overrun by dragons and monsters. Their leader, Zephyr, was the strongest of them all. His power was so great that his footsteps could cause earthquakes, and with the snap of a finger, he could create vicious thunderstorms all the way across the planet. 
+*Before the Anitos ruled over planet, it was completely overrun by dragons and monsters. Their leader, Zephyr, was the strongest of them all. His power was so great that his footsteps could cause earthquakes, and with the snap of a finger, he could create vicious thunderstorms all the way across the planet.*
  
-His fortress lay in the middle of the Uncharted Sea in the continent of Beauvé. His fortress was said to be 3 thick walls littered with the strongest soldiers and deadly traps, and a moat inside of it, with his castle residing in the absolute center of everything. His castle is said to have over 30 rooms, with his main chamber being blocked off by a great maze, and the entrance to it being guarded by the Assassin Trio, Zephyr’s strongest and most loyal soldiers.
+*His fortress lay in the middle of the Uncharted Sea in the continent of Beauvé. His fortress was said to be 3 thick walls littered with the strongest soldiers and deadly traps, and a moat inside of it, with his castle residing in the absolute center of everything. His castle is said to have over 30 rooms, with his main chamber being blocked off by a great maze, and the entrance to it being guarded by the Assassin Trio, Zephyr’s strongest and most loyal soldiers.*
  
-He ruled over the planet for 278 years, until the first Anito, Anais, fought back. Anais rose a group of three warriors; Idimal, Snowinona, and Ordeas. Idimal’s strength far surpassed many of the monsters, and he could cut down any enemy with his sword, Seigrift. Snowinona’s intelligence allowed her to cast many powerful spells to protect them from harm, among which were her favorite, Hypernova. Ordeas’ great eyesight and his skill with a bow were unmatched, and with his bow, the Red Eagle, he could shoot a monster from over a mile away. 
+*He ruled over the planet for 278 years, until the first Anito, Anais, fought back. Anais rose a group of three warriors; Idimal, Snowinona, and Ordeas. Idimal’s strength far surpassed many of the monsters, and he could cut down any enemy with his sword, Seigrift. Snowinona’s intelligence allowed her to cast many powerful spells to protect them from harm, among which were her favorite, Hypernova. Ordeas’ great eyesight and his skill with a bow were unmatched, and with his bow, the Red Eagle, he could shoot a monster from over a mile away.*
  
-Anais was the greatest there ever was. He was a brilliant strategist. He could accurately predict when and where an enemy would attack, and the best ways to counter it. He wielded no weapons. His power was called Harley. It all came from his spirit. When he was attack, he would release his spirit to attack, and with one touch, the attacker would fall.
+*Anais was the greatest there ever was. He was a brilliant strategist. He could accurately predict when and where an enemy would attack, and the best ways to counter it. He wielded no weapons. His power was called Harley. It all came from his spirit. When he was attack, he would release his spirit to attack, and with one touch, the attacker would fall.*
  
-When the four heroes passed the great maze, the Assassin Trio fought them. Idimal, Snowinona, and Ordeas fought them, while Anais entered the chamber. There Anais’ spirit fought against Zephyr’s mighty power in the battle to save the world. After an even battle, Anais defeated the dark king, and sealed his essence in a white orb labeled “ASIO.” After his defeat, all the monsters vanished, and the dragons were forced to hide underground.))
+*When the four heroes passed the great maze, the Assassin Trio fought them. Idimal, Snowinona, and Ordeas fought them, while Anais entered the chamber. There Anais’ spirit fought against Zephyr’s mighty power in the battle to save the world. After an even battle, Anais defeated the dark king, and sealed his essence in a white orb labeled “ASIO.” After his defeat, all the monsters vanished, and the dragons were forced to hide underground.*
  
 Chapter 1: The Ravaged Capital
+------------------------------
  
-((Harley is sitting on a tree branch, gazing out into the ocean. It was his favorite thing to do after a hard day of work. He then heard a call from his little sister, Mia, calling him home for dinner. He falls off the tree comedically, and the two head back to their home. Harley gives his sister her plate and they sit at their table to eat, their parents not present. Their father was a guard for the Anais army, so he was only home during holidays, and their mother disappeared long ago.))
+*Harley is sitting on a tree branch, gazing out into the ocean. It was his favorite thing to do after a hard day of work. He then heard a call from his little sister, Mia, calling him home for dinner. He falls off the tree comedically, and the two head back to their home. Harley gives his sister her plate and they sit at their table to eat, their parents not present. Their father was a guard for the Anais army, so he was only home during holidays, and their mother disappeared long ago.*
  
 The next day is Harley’s birthday, which means he has come of age and as such, he must go to the capital by himself to be given the king’s blessing. Once he gets dressed, his sister makes sure he’s ready by giving him a tutorial. After saying goodbye to her, as well as the people of his town, Harley began the long walk towards the capital. It was a very long walk, so he packed a lot of food and water. He had to follow the Cobble Trail, which led all the way to the capital, so thats where he stuck.
  
 Soon Anais Castle came into sight, however things looked very wrong. There was smoke trailing from the castle, and Harley sensed danger coming from there. He rushed towards Rosebush Town, *however as he reached the gates, many soldiers rushed out and attacked the unarmed Harley. These soldiers looked like the standard Anais soldiers, however their faces were heavily shadowed and unrecognizable. Confused, Harley tried to escape, and he barely managed to escape with his life from the soldiers. He retreated into the Rosebush forest, where the soldiers surprisingly didn’t follow him. Wounded and afraid, Harley ran deep into the forest until he collapsed from tiredness.*
  
-((Harley woke up due a mysterious flying kitten nudging him awake. The kitten introduces himself as Nyanko, Harley’s guardian spirit.)) Harley questions Nyanko about many things, but Nyanko primarily says he doesn’t know. Harley stands, despite his injuries, and insists on going back to the castle, but Nyanko tells him that it’d be better for Harley to go to Amethyst Town. Harley has the choice to either ignore Nyanko’s advice and return to Rosebush, or obey Nyanko and head to Amethyst Town.
+*Harley woke up due a mysterious flying kitten nudging him awake. The kitten introduces himself as Nyanko, Harley’s guardian spirit.* Harley questions Nyanko about many things, but Nyanko primarily says he doesn’t know. Harley stands, despite his injuries, and insists on going back to the castle, but Nyanko tells him that it’d be better for Harley to go to Amethyst Town. Harley has the choice to either ignore Nyanko’s advice and return to Rosebush, or obey Nyanko and head to Amethyst Town.
  
 If Harley returns to Rosebush, Nyanko will be disappointed in Harley’s distrust for him, but sticks close anyway. When they reach the castle, Harley notices that the soldiers are gone, and he walks up to the gates again. However he cant open them because the lever is broken, so it can only be opened from the other side. Nyanko suggests Harley walk around the walls and try to find an entrance.
  
-++++++After some walking, Harley finds a part of the wall thats cracked. Harley barely manages to slip through the crack, while Nyanko just phases through. Harley walks through the dark corridor until he finds a door that takes him into the city.
+---
+
+After some walking, Harley finds a part of the wall thats cracked. Harley barely manages to slip through the crack, while Nyanko just phases through. Harley walks through the dark corridor until he finds a door that takes him into the city.
  
 While in the city, Harley walks around, and finds no life at all. Soldiers patrol the area frequently, and Harley heads towards the castle while avoiding them. Once he reaches the castle gates, he finds two larger soldiers guarding the gate. Harley sneaks around them and goes around the castle, but unlike the wall, he couldn’t find a way through. 
  
@@ -41,7 +46,7 @@ If Harley had decided to go straight to Amethyst town, this wouldn’t have happ
  
 Nyanko explains how to fight, and in New Game+, Harley can choose to skip the tutorial. Nyanko also explains how to use abilities in New Game+. After killing the enemy, Nyanko tells Harley that they should get going. 
  
-Upon arriving, Nyanko tells Harley to seek the blacksmith and explain the situation at Rosebush. Harley finds a blacksmith named Malachai. Harley explains everything that was going on at Rosebush. Surprisingly, Malachai believes him. Malachai reveals a prophecy that goes, “The king will rise when the hero is reborn.” Malachai then explains how Harley looks remarkably similar to Anais. Harley denies this, and if Harley decided to go back to Rosebush, Nyanko will agree with Harley, as the hero wasn’t as stubborn as him. 
+Upon arriving, Nyanko tells Harley to seek the blacksmith and explain the situation at Rosebush. Harley finds a blacksmith named Malachai. Harley explains everything that was going on at Rosebush. Surprisingly, Malachai believes him. Malachai reveals a prophecy that goes, **“The king will rise when the hero is reborn.”** Malachai then explains how Harley looks remarkably similar to Anais. Harley denies this, and if Harley decided to go back to Rosebush, Nyanko will agree with Harley, as the hero wasn’t as stubborn as him. 
  
 Malachai tells Harley that he believes the Dark King is returning. He instructs Harley to head to the Ancient Anais Ruins and traverse the ruins, as deep inside there are the blueprints to build the ancient weapon wielded by Idimal. Harley asks why Idimal’s weapon if the Dark King was slain by Anais, to which Malachai responds that Anais didn’t have any weapons. He had a special kind of power that no blueprint could recreate.
  
@@ -57,13 +62,14 @@ Harley defeats the knights and finds a hidden exit in the room that leads back t
  
 Malachai instructs Harley that the other blacksmiths are Stefan from Idimal, Andre of Snowinona, and Rascal of Ordeas. Harley decides to find the blacksmiths. Harley and Malachai shake hands, and as Harley leaves, Nyanko tells him that he has two options: Go to Snowinona, or go to Ordeas. The chapter ends once Harley leaves Amethyst.
  
-                                 **Chapter 2: The First Blacksmith**
+Chapter 2: The First Blacksmith
+-------------------------------
 
-*If Harley went to Snowinona...
+*If Harley went to Snowinona...*
  
 Harley embarks on the path leading to Snowinona. Once he crosses the border he’ll have to stop by Plush City before heading to the Capital to speak to Queen Bridget. 
  
-((As Harley approaches the Anais-Snowinona border, he is stopped by a gray wolf. The gray wolf doesn’t really say anything, and just stands in his way. Once Harley moves closer, the wolf then grabs his arm and looks at it. He notices the mark on his hand, then takes a step back. He whispers to himself “Maybe...I need more research.” Then he vanishes in a flash of light.))
+*As Harley approaches the Anais-Snowinona border, he is stopped by a gray wolf. The gray wolf doesn’t really say anything, and just stands in his way. Once Harley moves closer, the wolf then grabs his arm and looks at it. He notices the mark on his hand, then takes a step back. He whispers to himself “Maybe...I need more research.” Then he vanishes in a flash of light.*
  
 Harley is confused by the interaction, and Nyanko expresses how that wolf seems familiar. They then approach the border, where a Snowinona guard stops him. He asks him to state his business. Here Harley has some dialogue choices: Bribe, Intimidate, or Honesty.
  
@@ -101,11 +107,11 @@ She tells you the room is soundproof, so no one can eavesdrop. She then asks wha
  
 Nyanko suggests you promise as well, giving Harley the option to either promise or not. If you don’t promise, she’ll tell you that she can’t tell you anything until you promise. Once you promise, Queen Bridget begins to tell you another part of the prophecy.
  
-((Anais’ spirit, Harley, will be reincarnated into the chosen Anito when the dark king returns.))
+**Anais’ spirit, Harley, will be reincarnated into the chosen Anito when the dark king returns.**
  
-Queen Bridget thinks Harley is the chosen one, to which Harley declines. But Queen Bridget truly believes this. *She then tells you that she is a descendent of Snowinona, and also reveals that after the war, Snowinona and Anais secretly had a baby together. This baby grew up to inherit the throne from Snowinona. This baby was named Anon. Snowinona raised him alone, with Anais secretly coming to see him, so Anon knew Anais was his father. However no one knew Snowinona and Anais had a child together. When Snowinona passed away, it was believed that she died without having children, and left Anon, who was assumed to be her nephew, with the throne. 
+Queen Bridget thinks Harley is the chosen one, to which Harley declines. But Queen Bridget truly believes this. *She then tells you that she is a descendent of Snowinona, and also reveals that after the war, Snowinona and Anais secretly had a baby together. This baby grew up to inherit the throne from Snowinona. This baby was named Anon. Snowinona raised him alone, with Anais secretly coming to see him, so Anon knew Anais was his father. However no one knew Snowinona and Anais had a child together. When Snowinona passed away, it was believed that she died without having children, and left Anon, who was assumed to be her nephew, with the throne.*
  
-A few years passed, and Anais’ daughter, Anna, inherits the throne from her father. Anais had a child with another woman simply so he could have an heir. Anna didn’t know that Anais was also Anon’s father, and Anon didn’t know Anna was Anais’ daughter. The two got married and had 3 children together; Chloe, Deryck, and Peter, but unlike Anais and Snowinona, everyone knew this happened. Despite that they were siblings, none of the children were born with issues. Peter inherited Anais’ throne, and Deryck inherited Snowinona’s throne. Chloe left both countries to live in Idimal. Peter and Deryck considered each other rivals, and neither knew that their parents were related.*
+*A few years passed, and Anais’ daughter, Anna, inherits the throne from her father. Anais had a child with another woman simply so he could have an heir. Anna didn’t know that Anais was also Anon’s father, and Anon didn’t know Anna was Anais’ daughter. The two got married and had 3 children together; Chloe, Deryck, and Peter, but unlike Anais and Snowinona, everyone knew this happened. Despite that they were siblings, none of the children were born with issues. Peter inherited Anais’ throne, and Deryck inherited Snowinona’s throne. Chloe left both countries to live in Idimal. Peter and Deryck considered each other rivals, and neither knew that their parents were related.*
  
 Somewhere down the line in Anais’ history, the King had an affair with a commoner, and the woman gave birth to Scotty, Harley’s great great great grandfather. All this blows Nyanko’s mind, but Harley apparently already knew all this. This means that Harley and Queen Bridget are related. Queen Bridget said there’s no one else who could be the chosen one, because Harley is the only descendent from Anais who shares a name with Anais’ spirit. 
  
@@ -121,7 +127,7 @@ Soon they reach Snow Rose, and walk around asking the inhabitants for André. Af
  
 While on the way, Harley encounters many different enemies, each getting stronger as he gets closer. Soon he hears a strange roar in the distance, and Nyanko says he’s scared. 
  
-((Upon reaching the lake, they find André in a cage in the middle of the lake. He begs them to free him, and Harley begins to walk on the ice. However once he gets close, the ice shifts below him, and the entire lake gets enclosed in a strage cage. The ice cracks, and a large frozen shark bursts out of the ice, goes over Harley’s head, and crashes back into the water. This begins the second boss.))
+*Upon reaching the lake, they find André in a cage in the middle of the lake. He begs them to free him, and Harley begins to walk on the ice. However once he gets close, the ice shifts below him, and the entire lake gets enclosed in a strage cage. The ice cracks, and a large frozen shark bursts out of the ice, goes over Harley’s head, and crashes back into the water. This begins the second boss.*
 
  
 The arena is made of several ice platforms on top of ice cold water. If Harley falls in the water, he slowly loses health, but he can swim by tapping the jump button. He can also jump out of the water this way. He can not attack under water. On Hero and Legend mode, Harley gains the slow effect after leaving, which cripples him to half speed for 10 seconds. 
@@ -144,7 +150,7 @@ Chapter 2 ends once the finishing dialogue with Nyanko and Harley ends.
  
 A fun note is that if Harley decides to head to Idimal before completing Snowinona’s story, the guards won’t let him through.
  
-If Harley went to Ordeas first...
+*If Harley went to Ordeas first...*
  
 Harley moves south towards the Ordeas border. As he approaches, Nyanko warns him that things seem pretty bad in Ordeas.
  
@@ -200,18 +206,20 @@ Upon reaching Rush city, they enter the Church of Praema, and explain everything
  
 Rascal tells Harley that he’s a very brave Anito, and that he expects great things from him. Rascal then departs to Anais. Nyanko suggests that Harley head to Idimal, as its closest. Like the previous chapter, Harley can either go to Idimal or Snowinona, with the same dialogue happening. The chapter ends once the dialogue between Nyanko and Harley concludes.
  
-                                       Chapter 3: The Black Lion
-If Harley went to Ordeas from Snowinona..
+Chapter 3: The Black Lion
+-------------------------
+
+*If Harley went to Ordeas from Snowinona..*
  
 Most of the entire part of this game will stay the same, only enemies and Praema will have higher health.
  
-If Harley went to Snowinona from Ordeas…
+*If Harley went to Snowinona from Ordeas…*
  
 Same as before, enemies and Arcterror will have higher health.
  
 **NOTE THAT HARLEY WON’T ENCOUNTER THE MYSTERIOUS WOLF DURING THIS CHAPTER IF HE TOOK EITHER OF THESE PATHS!**
  
-If Harley went to Idimal…
+*If Harley went to Idimal…*
  
 Whether Harley entered from Snowinona or Ordeas doesn’t really matter or make a difference, as Harley is heading to the Capital anyways. While on the way, Harley asks Nyanko about him being a guardian spirit, and whats the difference between Nyanko and Anais’ spirit.
  
@@ -219,17 +227,17 @@ Nyanko explains that Anais’ spirit could be seen by others when he was using i
  
 Harley then asked if he could do it, would it work with Nyanko, and Nyanko said yes it would. Nyanko then explained how spirits work. 
  
-((“Your spirit is unique only to you. It represents you at your core. A spirit can not die, however if their host dies, the spirit vanishes. Simply being able to see your spirit is great, as very few can. However Anais was able to turn his spirit into a weapon, and managed to use his spirit in a variety of great ways, for instance his spirit could form a sword, or it could completely focus on his hand, essentially giving him super strength. Or it could even shape into a clone of himself that could move independently. Thats what made him legendary.”))
+*“Your spirit is unique only to you. It represents you at your core. A spirit can not die, however if their host dies, the spirit vanishes. Simply being able to see your spirit is great, as very few can. However Anais was able to turn his spirit into a weapon, and managed to use his spirit in a variety of great ways, for instance his spirit could form a sword, or it could completely focus on his hand, essentially giving him super strength. Or it could even shape into a clone of himself that could move independently. Thats what made him legendary.”*
  
 Harley felt honored to be one of Anais’ ancestors. He hoped that he could learn how to use that power. Soon enough Harley reached the Capital, York Town, and was a bit overwhelmed. It was incredible. Paved roads, cars everywhere, lots of building, and power everywhere. He wondered why this was the only country with this type of technology. 
  
 Harley approached the castle, and went to the gates. However this time he was stopped by the guards, telling him to state his purpose. Harley says he must speak to the King to talk about the blacksmith, Stefan. The guards then ask why he’s seeking the blacksmith. Harley can either withhold this information or not. Either way, the guards will escort you to the king. 
  
-((Once in the King’s presence, Harley is surprised to see the king laying on his throne lazily, feeding himself grapes. Harley clears his throat, and the king throws a grape at him to shush him. Harley is forced to wait until the king addresses him.))
+*Once in the King’s presence, Harley is surprised to see the king laying on his throne lazily, feeding himself grapes. Harley clears his throat, and the king throws a grape at him to shush him. Harley is forced to wait until the king addresses him.*
  
 Eventually the king says his name is King Jestice and Harley must state his purpose. Harley says he is looking for the blacksmith Stefan, to which King Jestice tells him he’s in Benz Town. Harley is confused at how easy that was. King Jestice then tells him that if he doesn’t leave immediately he’s going to imprison him. Harley flinches, and King Jestice laughs, telling him just kidding. King Jestice then explains that he’s evil, and he’s planning a super secret plot to destroy Anais. Harley flinches again, and looks at the guards, who are giggling and rolling their eyes, but King Jestice isn’t laughing, which kind of freaks him out. King Jestice then says that before he can do that, however, he needs to find a baby unicorn and raise it as his own, only for it to turn into a magical weapon that he’ll use to destroy Anais. Harley raises an eyebrow, and realizes Nyanko is giggling. He soon realizes that King Jestice is obviously joking. After bidding farewell, Harley leaves to Benz Town.
  
-((Along the way to Benz town, Harley encounters the mysterious wolf again, who this time silently stares at him as Harley passes. Harley then stops and asks him who he his. The wolf smirks, and tells him that he’s a friend. He can’t give him his name yet, however. Harley asked him why he’s following him, to which he says he can’t tell you yet. He then walks into the woods, disappearing into the trees. Harley sighs and continues towards Benz Town.))
+*Along the way to Benz town, Harley encounters the mysterious wolf again, who this time silently stares at him as Harley passes. Harley then stops and asks him who he his. The wolf smirks, and tells him that he’s a friend. He can’t give him his name yet, however. Harley asked him why he’s following him, to which he says he can’t tell you yet. He then walks into the woods, disappearing into the trees. Harley sighs and continues towards Benz Town.*
  
 Upon reaching Benz Town, Harley realizes that its way too quiet. There were very few people out on the streets, and the ones who were kept their heads down and moved quickly. Harley decided to get what he needed, he’d need to knock on doors. 
  
@@ -237,7 +245,7 @@ After knocking around a bit, he finds Stefan, who’s appearance took him by sur
  
 If Harley entered from Snowinona, Nyanko will express that he’s not looking forward to the snow again. Harley begins the long trek through the snow and towards the mountains. Once he reached the mountains, he began the hard route upwards, that involved entering and exiting caves to move up the mountain.
  
-((Soon Harley encountered Kobi, who blocked the last cave exit that led towards the cabin where Silas was. Harley told him to hand over Silas, to which Kobi refused, and said that he won’t be leaving alive. It’s not every day that someone willingly offers themselves to be prey for the Dark King. Harley and Kobi then clashed swords, thus beginning the battle with him.))
+*Soon Harley encountered Kobi, who blocked the last cave exit that led towards the cabin where Silas was. Harley told him to hand over Silas, to which Kobi refused, and said that he won’t be leaving alive. It’s not every day that someone willingly offers themselves to be prey for the Dark King. Harley and Kobi then clashed swords, thus beginning the battle with him.*
  
 Kobi is an assassin, and as such he’s very agile, and can attack quickly. He has 3 main attacks. His first attack is him slicing Harley quickly with his sword. His second attack involves him rushing Harley, then jumping into the air and slicing downward. His last attack has him slash his sword in the ground, which sends a slash flying towards Harley. This is a pretty tough battle, as he’s very fast and can hit quickly.
  
@@ -245,7 +253,8 @@ Harley ends up defeating Kobi, and heads to save Silas. While in the log cabin, 
  
 In Benz town, Stefan thanks Harley very sincerely, and offers him Hits, but Harley refuses them, much to Nyanko’s distaste. Stefan thanks him again, and says his goodbyes to Silas, then heads out to Anais. Nyanko tells Harley that there’s one more blacksmith to go, and that he better be prepared. Harley nods, and heads off towards the next country, thus concluding the third chapter.
  
-                                             Chapter 4: The Last Blacksmith
+Chapter 4: The Last Blacksmith
+------------------------------
  
 This chapter will be visiting the last country you haven’t visited yet. The chapters will be exactly the same as it were if you had visited them before, but there are some differences if chapter 3 took place in Idimal. For instance, if you’re entering Ordeas from Idimal, Harley can stop by Hubbard and speak to Captain Starboard, who’ll tell him that he looks like he’s fought a goddess. Father Halo will also tell Harley that he should rest, as he looks very tired and not fit enough to speak to a goddess. Praema will also have an additional dialogue where she says that Harley seems to be a bit more powerful than she thought, considering how many tough enemies he’s fought.
  
@@ -255,15 +264,16 @@ Finally if Idimal was the last place visited, King Jestice will throw the grape 
  
 Once the last blacksmith returns to Anais, Nyanko tells Harley that he did it! Now he has to return to Amethyst and see if the blacksmiths have finished the sword, and that he must make haste! The chapter ends once the dialogue finishes.
  
-                                       Chapter 5: The Ravaged City
+Chapter 5: The Ravaged City
+---------------------------
  
 Upon re-entering Anais, the mysterious wolf once again stops Harley. He tells Harley that he’s quite impressive, and he doesn’t say that very often. He tells Harley that if he can restore Anais to how it was before, he’ll tell him more, and then vanishes. Harley proceeds on to Amethyst after Nyanko tells him that he thinks he knows who that wolf is, but can’t be too sure.
  
-((Upon reaching Amethyst, Harley sees that the four blacksmiths were waiting for him. Harley approaches, and Malachai tells Harley that he did it. Because of him, the four blacksmiths were able to create the sword for him. The show Harley the sword on the anvil. Stefan explains how they can’t touch the sword, as they aren’t the heroes. Harley picks up the sword, and swings it around a bit, then placed it in its sheath. Rascal explains how this sword isn’t exactly like Siegrift, Idimal’s sword. He explains that they felt the new hero should have a new sword.))
+*Upon reaching Amethyst, Harley sees that the four blacksmiths were waiting for him. Harley approaches, and Malachai tells Harley that he did it. Because of him, the four blacksmiths were able to create the sword for him. The show Harley the sword on the anvil. Stefan explains how they can’t touch the sword, as they aren’t the heroes. Harley picks up the sword, and swings it around a bit, then placed it in its sheath. Rascal explains how this sword isn’t exactly like Siegrift, Idimal’s sword. He explains that they felt the new hero should have a new sword.*
  
 Harley thanks him, and André tells him that the next thing he should do is go back to the Capital and seize the throne to restore the Anais back to how it was before. Harley nods, and departs towards the Capital
  
-Upon reaching the Capital, a guard blocking the gate seizes him. This time, however, Harley can fight back. He defeats the guard and opens the gate, entering the city. He has to fight his way through the city, and upon reaching the castle, its a straight shot to the throne room. Upon entering the throne room, te shadow welcomes him back, and this time he’s issued to execute you on sight. During this part, Harley has to fight two guards at a time to get closer.
+Upon reaching the Capital, a guard blocking the gate seizes him. This time, however, Harley can fight back. He defeats the guard and opens the gate, entering the city. He has to fight his way through the city, and upon reaching the castle, its a straight shot to the throne room. Upon entering the throne room, the shadow welcomes him back, and this time he’s issued to execute you on sight. During this part, Harley has to fight two guards at a time to get closer.
  
 After defeating all 10, the shadow laughs again, telling him that he’s gotten strong, but not strong enough. The shadow stands, and a huge aura of energy begins to circle around him, before releasing it in an explosion, triggering the battle.
  
@@ -271,13 +281,13 @@ This is Mist, a shadow created by the Dark King. He’s very fast and strong, an
  
 After a grueling battle, Mist falls, vanishing into thin air. Harley sits on the throne, and upon doing so, the whole kingdom became pure again. Nyanko praises him, then reminds him that the king must be around here. Harley searches the castle, and finds King Terrance locked up in a prison cell. He asks Harley what happened, and Harley explains that he killed Mist, and saved the kingdom. King Terrance thanks him sincerely, and reclaims his throne. 
  
-((While on the throne, Harley tells him everything that had happened. King Terrance nods, and tells him now would be the best time to receive his blessing, as he’s more than earned it. Harley kneeled to the King, and the King knighted him, bestowing his blessing and naming Harley a true hero.))
+*While on the throne, Harley tells him everything that had happened. King Terrance nods, and tells him now would be the best time to receive his blessing, as he’s more than earned it. Harley kneeled to the King, and the King knighted him, bestowing his blessing and naming Harley a true hero.*
  
 The King explains to Harley that he had sensed Zephyr’s return, and had issued an order to build a ship that will sail the Uncharted Sea. The King wanted to sail to Zephyr’s fortress and stop him from coming back. But Zephyr had moved quickly. He sent Mist to Anais, and he overpowered all the guards, and not even the King could stop him. As a result, he was imprisoned, and Mist claimed the throne. 
  
 King Terrance told Harley that he failed in preventing Zephyr’s return, but now Harley has come, and he’ll stop Zephyr. Harley accepts the responsibility, and tells King Terrance that he’ll defeat Zephyr. King Terrance thanks him, then tells him to go to Snowanais and speak to President Bruton. There, he must ask the President for a motor that will be used in the ship. He also wanted Harley to inform him of Zephyr’s return. Harley accepted this request, and left to Grass Springs, where Captain Shane can sail Harley to Snowanais. 
  
-((King Terrance and Harley shake hands and Harley departs to Grass Springs.)) The chapter ends once Harley exits the castle.
+*King Terrance and Harley shake hands and Harley departs to Grass Springs.* The chapter ends once Harley exits the castle.
  
                                               Chapter 6: A Devil in the Desert
  
