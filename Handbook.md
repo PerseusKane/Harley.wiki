@@ -1,13 +1,13 @@
                                       **“Harley” Official Handbook**
  
-**Table of Contents:**
-**Introduction**
-**List of Characters**
-**The map**
-**The gameplay**
-**Dictionary**
-**Story**
-**Credits**
+Table of Contents:
+Introduction
+List of Characters
+The map
+The gameplay
+Dictionary
+Story
+Credit
  
 **Introduction**
  
