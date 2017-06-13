@@ -1,4 +1,5 @@
 Main Characters
+---------------
  
 Anais - The original hero. He led the Three Lords in the war against Zephyr, the dark king. He is a male ferret. His fur is primarily silver, with a shade of gray around his eyes. He has red eyes. 
  
@@ -37,6 +38,7 @@ President Bruton - the President of Snowanais. He’s a golden retriever with br
 Queen Apple - the Queen of Flouresca. She’s a white deer and has green eyes. She’s very calm and loves nature. She rarely stays inside the castle and frequently goes on walks around the gardens.
  
 NPC Characters who give you quests
+----------------------------------
  
 Lina - Harley’s childhood friend. She is a female rabbit. She is primarily white, except she has a black tail. She has orange eyes. Asks Harley to bring her an apple.
  
@@ -61,6 +63,7 @@ Chuck - An old fox who lives in Anais. Asks Harley for 500 gold.
 Lina - A macaw that lives in Snowinona. Asks Harley for a golden feather.
  
 Enemies
+-------
  
 Slimeranean - a slime in the shape of a pomeranean. Its only attack is jumping around. 
  
@@ -99,6 +102,7 @@ Mini dragon - small dragon that can breathe fire. Sadly, it cant fly. Also may s
 E-ghost - ah! A ghost! Its corporeal hands will faze right through you. Kill it before it actually does harm! Your health slowly drains during fight, but ghost cant damage you. While it’s a nuisance, this enemy gives lots of exp upon defeat.
  
 Bosses
+------
  
 Twin Knights - Two dark knights guarding the blueprints to build the Siegrift, the legendary sword of Idimal. They have black armor and the helmets have ram horns as a design. 
  
